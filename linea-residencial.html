@@ -4,15 +4,62 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Línea Residencial - ACQUAPURALIFE</title>
-  <meta name="description" content="Purificadores residenciales en acrílico, acero, vidrio, UV y ósmosis inversa. Calidad, diseño y salud en cada modelo." />
+  <meta name="description" content="Modelos residenciales en acrílico: diseño moderno, fácil instalación, bajo mantenimiento." />
   <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
   <link rel="stylesheet" href="css/styles.css" />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    .modelos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin: 30px auto;
+      max-width: 1200px;
+    }
+    .modelo {
+      text-align: center;
+      width: 200px;
+    }
+    .modelo img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .modelo h3 {
+      margin-top: 10px;
+      font-size: 16px;
+      color: #333;
+    }
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/inicio-bg.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .btn-primary {
+      display: inline-block;
+      background-color: #25D366;
+      color: white;
+      padding: 12px 30px;
+      margin-top: 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+    }
+    .btn-primary:hover {
+      background-color: #128C7E;
+    }
+  </style>
 </head>
 <body>
   <!-- Botón flotante de WhatsApp -->
-  <a href="https://wa.me/3135194260?text=Hola,%20vi%20la%20línea%20residencial%20y%20quiero%20más%20información." 
+  <a href="https://wa.me/3135194260?text=Hola,%20quiero%20más%20información%20sobre%20sus%20sistemas%20residenciales." 
      class="whatsapp-btn" target="_blank">
      <i class="fab fa-whatsapp"></i>
   </a>
@@ -33,93 +80,90 @@
     </div>
   </header>
 
-  <!-- Sección Principal -->
-  <section class="product-line-page">
-    <div class="container">
-      <h1>Línea Residencial</h1>
-      <p class="subtitle">Sistemas de purificación diseñados para hogares que exigen agua 100% pura, libre de cloro, bacterias y sedimentos. Tecnología avanzada, diseño moderno y fácil mantenimiento.</p>
-
-      <a href="https://wa.me/3016228816?text=Hola,%20quiero%20información%20sobre%20la%20línea%20residencial." 
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Modelos Residenciales en Acrílico</h1>
+      <p>Ideales para espacios modernos. Disponibles en múltiples colores y diseños. Fácil instalación y bajo mantenimiento.</p>
+      <a href="https://wa.me/3016228816?text=Hola,%20quiero%20cotizar%20un%20sistema%20residencial." 
          class="btn-primary" target="_blank">
-         Consultar por WhatsApp
+         Cotiza por WhatsApp
       </a>
     </div>
   </section>
 
-  <!-- Galería por modelos -->
-  <section class="models-gallery">
-    <div class="container">
-
-      <!-- Acrílico -->
-      <div class="model-section">
-        <h2>Modelos en Acrílico</h2>
-        <p>Ideales para espacios modernos. Disponibles en múltiples colores y diseños. Fácil instalación y bajo mantenimiento.</p>
-        <div class="image-grid">
-          <div class="gallery-item"><img src="images/productos/residencial/acrilico/acrilico-1.jpg" alt="Modelo Acrílico 1"></div>
-          <div class="gallery-item"><img src="images/productos/residencial/acrilico/acrilico-2.jpg" alt="Modelo Acrílico 2"></div>
-          <div class="gallery-item"><img src="images/productos/residencial/acrilico/acrilico-3.jpg" alt="Modelo Acrílico 3"></div>
-        </div>
-        <a href="https://wa.me/3016228816?text=Hola,%20quiero%20información%20de%20los%20modelos%20en%20acrílico." 
-           class="btn-small" target="_blank">Solicitar info</a>
+  <!-- Modelos en Acrílico -->
+  <section class="modelos-section" style="padding: 50px 20px; background-color: #f9f9f9;">
+    <h2 style="text-align: center; color: #2c3e50;">Modelos en Acrílico</h2>
+    <div class="modelos">
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/1diamante.png" alt="Modelo Diamante">
+        <h3>Modelo Diamante</h3>
       </div>
-
-      <!-- Acero Inoxidable -->
-      <div class="model-section">
-        <h2>Modelos en Acero Inoxidable</h2>
-        <p>Durabilidad extrema y acabado premium. Perfectos para cocinas modernas y clientes exigentes.</p>
-        <div class="image-grid">
-          <div class="gallery-item"><img src="images/productos/residencial/acero/acero-1.jpg" alt="Modelo Acero 1"></div>
-          <div class="gallery-item"><img src="images/productos/residencial/acero/acero-2.jpg" alt="Modelo Acero 2"></div>
-        </div>
-        <a href="https://wa.me/3016228816?text=Hola,%20quiero%20información%20de%20los%20modelos%20en%20acero%20inoxidable." 
-           class="btn-small" target="_blank">Solicitar info</a>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/2fc.png" alt="Modelo FC">
+        <h3>Modelo FC</h3>
       </div>
-
-      <!-- Vidrio y Acero -->
-      <div class="model-section">
-        <h2>Modelos en Vidrio y Acero</h2>
-        <p>Diseño elegante y sofisticado. Ideal para espacios modernos que buscan un toque premium.</p>
-        <div class="image-grid">
-          <div class="gallery-item"><img src="images/productos/residencial/vidrio-acero/vidrio-acero-1.jpg" alt="Vidrio y Acero 1"></div>
-          <div class="gallery-item"><img src="images/productos/residencial/vidrio-acero/vidrio-acero-2.jpg" alt="Vidrio y Acero 2"></div>
-        </div>
-        <a href="https://wa.me/3016228816?text=Hola,%20quiero%20información%20de%20los%20modelos%20en%20vidrio%20y%20acero." 
-           class="btn-small" target="_blank">Solicitar info</a>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/3fcmini.png" alt="Modelo FC Mini">
+        <h3>Modelo FC Mini</h3>
       </div>
-
-      <!-- Empotrados -->
-      <div class="model-section">
-        <h2>Modelos Empotrados</h2>
-        <p>Integración perfecta en muebles o paredes. Diseño minimalista y moderno para espacios premium.</p>
-        <div class="image-grid">
-          <div class="gallery-item"><img src="images/productos/residencial/empotrada/empotrada-1.jpg" alt="Modelo Empotrado 1"></div>
-        </div>
-        <a href="https://wa.me/3016228816?text=Hola,%20quiero%20información%20de%20los%20modelos%20empotrados." 
-           class="btn-small" target="_blank">Solicitar info</a>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/4aeroclon.png" alt="Modelo Aeroclón">
+        <h3>Modelo Aeroclón</h3>
       </div>
-
-      <!-- Ultravioleta -->
-      <div class="model-section">
-        <h2>Sistema Ultravioleta (UV)</h2>
-        <p>Elimina bacterias y virus con tecnología UV. Ideal para familias que buscan máxima seguridad.</p>
-        <div class="image-grid">
-          <div class="gallery-item"><img src="images/productos/residencial/ultravioleta/uv-1.jpg" alt="Sistema UV"></div>
-        </div>
-        <a href="https://wa.me/3016228816?text=Hola,%20quiero%20información%20del%20sistema%20UV." 
-           class="btn-small" target="_blank">Solicitar info</a>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/5aerodinamica.png" alt="Modelo Aerodinámica">
+        <h3>Modelo Aerodinámica</h3>
       </div>
-
-      <!-- Ósmosis Inversa -->
-      <div class="model-section">
-        <h2>Ósmosis Inversa</h2>
-        <p>Purificación profunda con eliminación de sales, metales pesados y contaminantes. Agua ultra pura.</p>
-        <div class="image-grid">
-          <div class="gallery-item"><img src="images/productos/residencial/osmosis-inversa/osmosis-1.jpg" alt="Ósmosis Inversa 1"></div>
-        </div>
-        <a href="https://wa.me/3016228816?text=Hola,%20quiero%20información%20de%20ósmosis%20inversa." 
-           class="btn-small" target="_blank">Solicitar info</a>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/6pa2094mini.png" alt="Modelo PA2094 Mini">
+        <h3>Modelo PA2094 Mini</h3>
       </div>
-
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/7supermini.png" alt="Modelo Supermini">
+        <h3>Modelo Supermini</h3>
+      </div>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/8bg.png" alt="Modelo BG">
+        <h3>Modelo BG</h3>
+      </div>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/9mca.png" alt="Modelo MCA">
+        <h3>Modelo MCA</h3>
+      </div>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/10chef.png" alt="Modelo Chef">
+        <h3>Modelo Chef</h3>
+      </div>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/11gota.png" alt="Modelo Gota">
+        <h3>Modelo Gota</h3>
+      </div>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/12oso.png" alt="Modelo Oso">
+        <h3>Modelo Oso</h3>
+      </div>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/13vaca.png" alt="Modelo Vaca">
+        <h3>Modelo Vaca</h3>
+      </div>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/14pina.png" alt="Modelo Piña">
+        <h3>Modelo Piña</h3>
+      </div>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/15fresa.png" alt="Modelo Fresa">
+        <h3>Modelo Fresa</h3>
+      </div>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/16manzana verde.png" alt="Modelo Manzana Verde">
+        <h3>Modelo Manzana Verde</h3>
+      </div>
+      <div class="modelo">
+        <img src="images/productos/residencial/acrilico/17manzana-roja.png" alt="Modelo Manzana Roja">
+        <h3>Modelo Manzana Roja</h3>
+      </div>
     </div>
   </section>
 
